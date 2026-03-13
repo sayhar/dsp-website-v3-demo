@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dangerous Speech Project — Partner With Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --coral: #f6795a;
+      --coral-dark: #e5603e;
+      --dark-bg: #1a1a1a;
+      --dark-card: #222222;
+      --dark-overlay: rgba(255,255,255,0.06);
+      --dark-border: rgba(255,255,255,0.1);
+      --white: #ffffff;
+      --light-gray: rgba(255,255,255,0.75);
+      --muted: rgba(255,255,255,0.5);
+      --font: 'Open Sans', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font);
+      background-color: var(--dark-bg);
+      color: var(--white);
+      line-height: 1.65;
+      font-size: 16px;
+      font-weight: 400;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      height: 70px;
+      background: rgba(26, 26, 26, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--dark-border);
+    }
+
+    .nav-logo {
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .nav-logo span {
+      color: var(--coral);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--light-gray);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--coral);
+    }
+
+    .nav-cta {
+      background: var(--coral);
+      color: var(--white) !important;
+      padding: 9px 20px;
+      border-radius: 3px;
+      transition: background 0.2s !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--coral-dark) !important;
+      color: var(--white) !important;
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 40px 80px;
+      background: linear-gradient(
+        135deg,
+        #1a1a1a 0%,
+        #1f1f1f 40%,
+        #1a1a1a 100%
+      );
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: radial-gradient(ellipse at 70% 40%, rgba(246, 121, 90, 0.08) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--coral);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 5vw, 56px);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--coral);
+    }
+
+    .hero-lead {
+      font-size: 18px;
+      font-weight: 300;
+      line-height: 1.7;
+      color: var(--light-gray);
+      margin-bottom: 36px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--coral);
+      color: var(--white);
+      padding: 14px 28px;
+      border-radius: 3px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--coral-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      display: inline-block;
+      border: 1px solid var(--dark-border);
+      color: var(--light-gray);
+      padding: 14px 28px;
+      border-radius: 3px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--coral);
+      color: var(--coral);
+    }
+
+    .hero-stat-block {
+      display: grid;
+      gap: 24px;
+    }
+
+    .hero-stat {
+      background: var(--dark-overlay);
+      border: 1px solid var(--dark-border);
+      border-radius: 6px;
+      padding: 24px 28px;
+    }
+
+    .hero-stat-number {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--coral);
+      line-height: 1;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-stat-label {
+      font-size: 13px;
+      color: var(--light-gray);
+      font-weight: 400;
+      line-height: 1.4;
+    }
+
+    /* ─── SECTION DEFAULTS ─── */
+    section {
+      padding: 90px 40px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--coral);
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .section-lead {
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--light-gray);
+      line-height: 1.7;
+      max-width: 640px;
+      margin-bottom: 60px;
+    }
+
+    /* ─── INSIGHT SECTION ─── */
+    .insight {
+      background: var(--dark-bg);
+    }
+
+    .insight-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .insight-body {
+      font-size: 16px;
+      color: var(--light-gray);
+      line-height: 1.75;
+    }
+
+    .insight-body p {
+      margin-bottom: 20px;
+    }
+
+    .insight-callout {
+      background: var(--dark-overlay);
+      border-left: 3px solid var(--coral);
+      border-radius: 0 6px 6px 0;
+      padding: 28px 32px;
+      margin-top: 10px;
+    }
+
+    .insight-callout blockquote {
+      font-size: 20px;
+      font-weight: 300;
+      font-style: italic;
+      color: var(--white);
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    .insight-callout cite {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--coral);
+      font-style: normal;
+    }
+
+    .framework-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .framework-step {
+      background: var(--dark-overlay);
+      border: 1px solid var(--dark-border);
+      border-radius: 6px;
+      padding: 20px 24px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--coral);
+      min-width: 28px;
+      padding-top: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .step-content strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .step-content span {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    /* ─── EVIDENCE SECTION ─── */
+    .evidence {
+      background: #1f1f1f;
+      border-top: 1px solid var(--dark-border);
+      border-bottom: 1px solid var(--dark-border);
+    }
+
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .evidence-card {
+      background: var(--dark-bg);
+      border: 1px solid var(--dark-border);
+      border-radius: 6px;
+      padding: 32px 28px;
+    }
+
+    .evidence-card:hover {
+      border-color: rgba(246, 121, 90, 0.4);
+    }
+
+    .evidence-tag {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--coral);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .evidence-tag::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--dark-border);
+    }
+
+    .evidence-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 12px;
+      color: var(--white);
+    }
+
+    .evidence-card p {
+      font-size: 14px;
+      color: var(--light-gray);
+      line-height: 1.65;
+    }
+
+    .evidence-metric {
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--dark-border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .evidence-metric strong {
+      color: var(--coral);
+      font-size: 22px;
+      font-weight: 800;
+      display: block;
+      margin-bottom: 4px;
+      letter-spacing: -0.02em;
+    }
+
+    /* ─── THEORY OF CHANGE ─── */
+    .theory {
+      background: var(--dark-bg);
+    }
+
+    .theory-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .theory-text {
+      font-size: 16px;
+      color: var(--light-gray);
+      line-height: 1.75;
+    }
+
+    .theory-text p {
+      margin-bottom: 20px;
+    }
+
+    .theory-text strong {
+      color: var(--white);
+    }
+
+    .why-now {
+      background: var(--dark-overlay);
+      border: 1px solid var(--dark-border);
+      border-radius: 6px;
+      padding: 32px;
+    }
+
+    .why-now h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-size: 12px;
+    }
+
+    .why-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .why-list li {
+      display: flex;
+      gap: 14px;
+      font-size: 14px;
+      color: var(--light-gray);
+      line-height: 1.5;
+    }
+
+    .why-list li::before {
+      content: '→';
+      color: var(--coral);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* ─── NETWORK SECTION ─── */
+    .network {
+      background: #1f1f1f;
+      border-top: 1px solid var(--dark-border);
+    }
+
+    .network-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .network-item {
+      background: var(--dark-bg);
+      border: 1px solid var(--dark-border);
+      border-radius: 6px;
+      padding: 28px;
+    }
+
+    .network-item h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .network-item p {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* ─── TEAM ─── */
+    .team {
+      background: var(--dark-bg);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-bottom: 60px;
+    }
+
+    .team-card {
+      background: var(--dark-overlay);
+      border: 1px solid var(--dark-border);
+      border-radius: 6px;
+      padding: 28px 24px;
+    }
+
+    .team-name {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--white);
+    }
+
+    .team-role {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--coral);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+    }
+
+    .team-bio {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .funders-bar {
+      border-top: 1px solid var(--dark-border);
+      padding-top: 48px;
+    }
+
+    .funders-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .funders-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .funder-tag {
+      background: var(--dark-overlay);
+      border: 1px solid var(--dark-border);
+      border-radius: 3px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--light-gray);
+    }
+
+    /* ─── INVEST ─── */
+    .invest {
+      background: #1f1f1f;
+      border-top: 1px solid var(--dark-border);
+    }
+
+    .invest-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .invest-text {
+      font-size: 16px;
+      color: var(--light-gray);
+      line-height: 1.75;
+    }
+
+    .invest-text p {
+      margin-bottom: 20px;
+    }
+
+    .invest-text strong {
+      color: var(--white);
+    }
+
+    .priorities {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .priority-card {
+      background: var(--dark-bg);
+      border: 1px solid var(--dark-border);
+      border-radius: 6px;
+      padding: 24px;
+    }
+
+    .priority-card h4 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .priority-card p {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* ─── CTA ─── */
+    .cta-section {
+      background: var(--dark-bg);
+      text-align: center;
+      padding: 100px 40px;
+    }
+
+    .cta-section .section-label {
+      display: inline-block;
+    }
+
+    .cta-section .section-title {
+      max-width: 600px;
+      margin: 0 auto 20px;
+    }
+
+    .cta-section .section-lead {
+      margin: 0 auto 40px;
+      text-align: center;
+    }
+
+    .cta-actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .contact-detail {
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .contact-detail a {
+      color: var(--coral);
+      text-decoration: none;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: #111;
+      border-top: 1px solid var(--dark-border);
+      padding: 40px;
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .footer-brand {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--light-gray);
+    }
+
+    .footer-brand span {
+      color: var(--coral);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .footer-links a {
+      font-size: 12px;
+      color: var(--muted);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--coral);
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      nav {
+        padding: 0 20px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      section {
+        padding: 60px 20px;
+      }
+
+      .hero {
+        padding: 100px 20px 60px;
+      }
+
+      .hero-content,
+      .insight-grid,
+      .theory-layout,
+      .invest-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .evidence-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .network-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .funders-list {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ─── NAVIGATION ─── -->
+<nav>
+  <a href="#" class="nav-logo">Dangerous <span>Speech</span> Project</a>
+  <ul class="nav-links">
+    <li><a href="#insight">The Research</a></li>
+    <li><a href="#evidence">Evidence</a></li>
+    <li><a href="#why-now">Why Now</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#invest" class="nav-cta">Partner With Us</a></li>
+  </ul>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section class="hero">
+  <div class="hero-content">
+    <div>
+      <div class="hero-eyebrow">A Donor Briefing — 2025</div>
+      <h1>Before violence,<br>there is <em>speech.</em></h1>
+      <p class="hero-lead">
+        Susan Benesch coined the term "dangerous speech" and built the framework governments, platforms, and researchers now use to identify the window between incitement and mass violence — and act in it.
+      </p>
+      <div class="hero-actions">
+        <a href="#invest" class="btn-primary">Partner With Us</a>
+        <a href="#insight" class="btn-ghost">See the Research</a>
+      </div>
+    </div>
+
+    <div class="hero-stat-block">
+      <div class="hero-stat">
+        <div class="hero-stat-number">6,600+</div>
+        <div class="hero-stat-label">Dangerous speech incidents documented in Kenya (Umati project, 2012–13) — the largest such database from a single country at the time</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">7,500+</div>
+        <div class="hero-stat-label">Facebook comments analyzed in Slovakia counterspeech study — showing measurable shifts in bystander behavior</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">17+</div>
+        <div class="hero-stat-label">Countries where the #iamhere counterspeech network — studied by DSP in a landmark ethnographic paper — operates today</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CORE INSIGHT ─── -->
+<section class="insight" id="insight">
+  <div class="container">
+    <div class="insight-grid">
+      <div>
+        <div class="section-label">The Core Insight</div>
+        <h2 class="section-title">There is a narrow window of intervention.</h2>
+        <div class="insight-body">
+          <p>
+            Susan Benesch developed the concept of "dangerous speech" after studying the rhetoric that precedes mass intergroup violence — from Rwanda to the former Yugoslavia to Myanmar. The pattern is consistent: specific kinds of speech reliably prime audiences to condone or commit violence against a targeted group.
+          </p>
+          <p>
+            The insight that makes DSP's work fundable is this: if the conditions that make speech dangerous can be identified before violence occurs, then targeted interventions — counterspeech, platform policy, community resilience — become possible. The window is real and narrow. DSP's research defines it.
+          </p>
+          <p>
+            Benesch's academic paper "Vile Crime or Inalienable Right: Defining Incitement to Genocide" (Virginia Journal of International Law, 2008) has been cited by over 2,000 scholars. Since 2010, she has worked with the UN Special Adviser on the Prevention of Genocide to provide practical tools for identifying dangerous speech in pre-crisis contexts.
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <div class="insight-callout">
+          <blockquote>"Dangerous speech is any form of communication that can increase the risk that one group of people will violently turn against another."</blockquote>
+          <cite>Susan Benesch, Executive Director — Dangerous Speech Project</cite>
+        </div>
+
+        <br>
+
+        <div class="section-label" style="margin-top: 8px;">The Five-Variable Framework</div>
+        <div class="framework-steps">
+          <div class="framework-step">
+            <div class="step-num">01</div>
+            <div class="step-content">
+              <strong>Speaker</strong>
+              <span>Influence, credibility, authority over the audience</span>
+            </div>
+          </div>
+          <div class="framework-step">
+            <div class="step-num">02</div>
+            <div class="step-content">
+              <strong>Audience</strong>
+              <span>Susceptibility, prior grievances, social cohesion</span>
+            </div>
+          </div>
+          <div class="framework-step">
+            <div class="step-num">03</div>
+            <div class="step-content">
+              <strong>Speech Content</strong>
+              <span>Dehumanization, threat assertions, coded language</span>
+            </div>
+          </div>
+          <div class="framework-step">
+            <div class="step-num">04</div>
+            <div class="step-content">
+              <strong>Historical &amp; Social Context</strong>
+              <span>Prior conflict, existing intergroup tensions</span>
+            </div>
+          </div>
+          <div class="framework-step">
+            <div class="step-num">05</div>
+            <div class="step-content">
+              <strong>Means of Dissemination</strong>
+              <span>Reach, amplification, platform dynamics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── EVIDENCE ─── -->
+<section class="evidence" id="evidence">
+  <div class="container">
+    <div class="section-label">Field-Level Evidence</div>
+    <h2 class="section-title">Where the research has been put to work.</h2>
+    <p class="section-lead">DSP's work spans multiple countries, election cycles, and research methodologies. These are documented, published outcomes — not projections.</p>
+
+    <div class="evidence-grid">
+
+      <div class="evidence-card">
+        <div class="evidence-tag">Kenya · 2012–2013</div>
+        <h3>Umati: Building the Field's First Large-Scale Database</h3>
+        <p>
+          In the nine months before and during Kenya's 2013 general election, the Umati project — using DSP's framework — monitored dangerous speech across blogs, Facebook, Twitter, and forums in seven languages including Kikuyu, Kalenjin, and Luo. The result was the largest database of dangerous speech from a single country assembled to that point.
+        </p>
+        <div class="evidence-metric">
+          <strong>6,600+</strong>
+          incidents documented; methodology now replicable in other countries
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-tag">Myanmar · 2014</div>
+        <h3>Panzagar: Counterspeech at Scale</h3>
+        <p>
+          As anti-Muslim dangerous speech spread on Facebook in Myanmar, tech activists launched the Panzagar ("flower speech") counterspeech campaign — with DSP's support in getting Facebook's attention on enforcement. Thousands adopted the pledge within days of launch, creating an organic counter-narrative to dehumanizing content.
+        </p>
+        <div class="evidence-metric">
+          <strong>Thousands</strong>
+          adopted the pledge within days; Facebook subsequently increased enforcement attention on Myanmar content
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-tag">Slovakia · 2016–2017</div>
+        <h3>Counterspeech Changes Bystander Behavior</h3>
+        <p>
+          In a study analyzing over 7,500 Facebook comments (Miškolci et al., 2018), researchers found that when anti-Roma comments were followed by counterspeech in the same thread, bystanders were measurably more likely to post supportive comments about Roma people. This is one of the first quantitative demonstrations of counterspeech shifting discourse norms.
+        </p>
+        <div class="evidence-metric">
+          <strong>7,500+</strong>
+          comments analyzed; statistically significant bystander effect documented
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-tag">Sweden &amp; 17+ Countries · 2021</div>
+        <h3>First Ethnographic Study of Organized Counterspeech</h3>
+        <p>
+          DSP's Director of Research Cathy Buerger published the first-ever ethnographic study of an organized counterspeech group — the Swedish-originated #jagärhär (now #iamhere) network, which has grown to 150,000+ members across 17+ countries. The research documents how collective action increases both willingness and effectiveness of counterspeech.
+        </p>
+        <div class="evidence-metric">
+          <strong>150,000+</strong>
+          network members; published in <em>Social Media + Society</em> (peer-reviewed)
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-tag">UN Advisory · Since 2010</div>
+        <h3>Working Inside Prevention Institutions</h3>
+        <p>
+          Since 2010, Susan Benesch has worked directly with the UN Special Adviser on the Prevention of Genocide to develop practical tools for identifying dangerous speech before violence escalates. This ongoing advisory relationship gives DSP's research direct institutional reach into international conflict prevention infrastructure.
+        </p>
+        <div class="evidence-metric">
+          <strong>15 years</strong>
+          of direct engagement with UN genocide prevention mechanisms
+        </div>
+      </div>
+
+      <div class="evidence-card">
+        <div class="evidence-tag">2024 U.S. Elections</div>
+        <h3>Bringing the Framework to Democratic Contexts</h3>
+        <p>
+          DSP published "Revolutionary Rhetoric: Patriotism and dangerous speech during the 2024 U.S. Election Campaign" — applying the framework to domestic political speech for the first time at this scale. The project also studied dangerous speech connected to political advertising, extending DSP's methodology to new contexts.
+        </p>
+        <div class="evidence-metric">
+          <strong>Peer-reviewed</strong>
+          research and public reports; methodology transferable across political contexts
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── THEORY OF CHANGE / WHY NOW ─── -->
+<section class="theory" id="why-now">
+  <div class="container">
+    <div class="theory-layout">
+      <div>
+        <div class="section-label">Theory of Change</div>
+        <h2 class="section-title">Why this matters at this moment.</h2>
+        <div class="theory-text">
+          <p>
+            The infrastructure for spreading dangerous speech at scale — social media platforms, algorithmic amplification, encrypted messaging — has advanced significantly faster than the infrastructure for studying or countering it. DSP operates in the gap.
+          </p>
+          <p>
+            The project's approach is deliberately <strong>non-censorship</strong>: the research consistently finds that counterspeech — organized, well-timed responses that shift discourse norms — is more durable than removal alone. This positions DSP as credible to both civil liberties advocates and platform trust &amp; safety teams.
+          </p>
+          <p>
+            DSP is not a crisis responder. It is a <strong>research organization that produces tools and frameworks</strong> used by people who are in position to act — platform policy teams, UN agencies, civil society groups, governments — before a situation escalates.
+          </p>
+        </div>
+      </div>
+
+      <div class="why-now">
+        <h3>Current Risk Environment</h3>
+        <ul class="why-list">
+          <li>Major social media platforms have reduced or eliminated trust &amp; safety staffing, creating new enforcement gaps that DSP's policy advisory work is positioned to address</li>
+          <li>2025–2026 election cycles across South Asia, Sub-Saharan Africa, and Southeast Asia represent predictable high-risk moments for dangerous speech escalation</li>
+          <li>AI-generated content has created new amplification vectors that existing dangerous speech frameworks were not designed to assess — DSP is actively extending its methodology</li>
+          <li>Academic freedom to study online content is under pressure; DSP is a founding member of the Coalition for Independent Technology Research</li>
+          <li>The Christchurch Call Advisory Network — of which DSP is a member — is developing post-Christchurch enforcement standards now being adopted by governments</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── NETWORK & COALITIONS ─── -->
+<section class="network" id="network">
+  <div class="container">
+    <div class="section-label">Institutional Reach</div>
+    <h2 class="section-title">Not an island — a node in a global network.</h2>
+    <p class="section-lead">DSP's research is used because DSP is embedded in the institutions that set policy.</p>
+
+    <div class="network-grid">
+      <div class="network-item">
+        <h3>Christchurch Call Advisory Network</h3>
+        <p>The multi-government initiative created after the 2019 Christchurch attacks to eliminate terrorist and violent extremist online content. DSP provides research input to the standards being adopted by governments and platforms.</p>
+      </div>
+      <div class="network-item">
+        <h3>Global Network Initiative</h3>
+        <p>The leading multi-stakeholder organization on freedom of expression and privacy in technology. DSP's membership gives it standing in the conversations where platform governance norms are set.</p>
+      </div>
+      <div class="network-item">
+        <h3>Coalition for Independent Technology Research</h3>
+        <p>DSP is a founding member of this coalition, which advocates for researchers' ability to study online content — a capacity that is increasingly under legal and regulatory threat.</p>
+      </div>
+      <div class="network-item">
+        <h3>UN Genocide Prevention</h3>
+        <p>Direct advisory relationship with the UN Special Adviser on the Prevention of Genocide since 2010 — bringing the dangerous speech framework into international early warning and prevention systems.</p>
+      </div>
+      <div class="network-item">
+        <h3>Spotify Safety Advisory Council</h3>
+        <p>DSP provides content moderation policy advisory services to Spotify, representing an applied channel for translating research into platform practice.</p>
+      </div>
+      <div class="network-item">
+        <h3>Change the Terms Coalition</h3>
+        <p>A coalition of civil rights organizations developing model policies for platforms to adopt on hateful conduct — with DSP contributing research and framework expertise.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TEAM ─── -->
+<section class="team" id="team">
+  <div class="container">
+    <div class="section-label">The Team</div>
+    <h2 class="section-title">Lean, credentialed, and independent.</h2>
+    <p class="section-lead">DSP operates as a four-person team with deep institutional ties, affiliated with Harvard's Berkman Klein Center and American University.</p>
+
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-name">Susan Benesch</div>
+        <div class="team-role">Executive Director</div>
+        <div class="team-bio">Human rights lawyer, journalist, and former Yale Law graduate. Coined the term "dangerous speech." Faculty Associate at Harvard's Berkman Klein Center. Teaches at American University's School of International Service.</div>
+      </div>
+      <div class="team-card">
+        <div class="team-name">Cathy Buerger</div>
+        <div class="team-role">Director of Research</div>
+        <div class="team-bio">PhD in Anthropology (University of Connecticut). Published the first ethnographic study of an organized online counterspeech group. Managing Editor, Journal of Human Rights.</div>
+      </div>
+      <div class="team-card">
+        <div class="team-name">Tonei Glavinic</div>
+        <div class="team-role">Director of Operations</div>
+        <div class="team-bio">Background in political science and social justice (American University, Loyola). Manages DSP's operational infrastructure across multiple international research programs.</div>
+      </div>
+      <div class="team-card">
+        <div class="team-name">Emeline O'Hara</div>
+        <div class="team-role">Communications Manager</div>
+        <div class="team-bio">Studied intersectional feminism and film (Hampshire College). Manages DSP's public presence and translates complex research into accessible public communication.</div>
+      </div>
+    </div>
+
+    <div class="funders-bar">
+      <div class="funders-label">Current &amp; Former Funders</div>
+      <div class="funders-list">
+        <div class="funder-tag">MacArthur Foundation</div>
+        <div class="funder-tag">Ford Foundation</div>
+        <div class="funder-tag">Open Society Foundations</div>
+        <div class="funder-tag">Google.org</div>
+        <div class="funder-tag">U.S. Institute of Peace</div>
+        <div class="funder-tag">Fetzer Institute</div>
+        <div class="funder-tag">Public Safety Canada</div>
+        <div class="funder-tag">Spotify</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── INVESTMENT PRIORITIES ─── -->
+<section class="invest" id="invest">
+  <div class="container">
+    <div class="invest-grid">
+      <div>
+        <div class="section-label">For Funders</div>
+        <h2 class="section-title">Where new investment goes to work.</h2>
+        <div class="invest-text">
+          <p>
+            DSP is a small team with outsized leverage: its research is used by platforms, governments, and international organizations that the project itself could not reach if it were operating at greater scale but less depth.
+          </p>
+          <p>
+            The four current funding priorities reflect a deliberate expansion from <strong>framework development</strong> into <strong>applied research and field deployment</strong> — moving DSP's tools closer to the people in position to use them.
+          </p>
+          <p>
+            DSP does not accept funding that compromises editorial or academic independence. All grants from governments, corporations above $10,000, or anonymous donors require Advisory Board approval. This is a feature, not a constraint.
+          </p>
+        </div>
+      </div>
+
+      <div class="priorities">
+        <div class="priority-card">
+          <h4>Global Election Monitoring (2025–2026)</h4>
+          <p>Extending the Umati methodology to high-risk election cycles in South Asia, West Africa, and Southeast Asia — applying the framework built in Kenya to new linguistic and political contexts.</p>
+        </div>
+        <div class="priority-card">
+          <h4>AI-Generated Dangerous Speech</h4>
+          <p>Developing assessment criteria for AI-generated content — a gap in existing frameworks. This is the next methodological frontier for the field.</p>
+        </div>
+        <div class="priority-card">
+          <h4>Counterspeech Deployment Research</h4>
+          <p>Moving beyond efficacy studies into deployment: what organizational structures, training formats, and platform affordances make counterspeech campaigns actually work at scale?</p>
+        </div>
+        <div class="priority-card">
+          <h4>Platform Policy Advisory</h4>
+          <p>Expanding structured advisory relationships with platform trust &amp; safety teams — at a moment when platform policy capacity has contracted and independent expertise is in higher demand.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ─── -->
+<section class="cta-section" id="contact">
+  <div class="container">
+    <div class="section-label">Get Involved</div>
+    <h2 class="section-title">The window is narrow. So is the team.</h2>
+    <p class="section-lead">
+      DSP is a four-person operation with proven methodology, an established publication record, and direct relationships with the institutions that set global speech governance policy. Funding goes directly to field research.
+    </p>
+    <div class="cta-actions">
+      <a href="https://dangerousspeech.org/donate" class="btn-primary" target="_blank">Donate to DSP</a>
+      <a href="https://dangerousspeech.org" class="btn-ghost" target="_blank">dangerousspeech.org</a>
+    </div>
+    <div class="contact-detail">
+      Questions about major gifts or foundation partnerships? Contact <a href="mailto:info@dangerousspeech.org">info@dangerousspeech.org</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">Dangerous <span>Speech</span> Project</div>
+    <ul class="footer-links">
+      <li><a href="https://dangerousspeech.org" target="_blank">Main Site</a></li>
+      <li><a href="https://dangerousspeech.org/publications/" target="_blank">Research Library</a></li>
+      <li><a href="https://dangerousspeech.org/funding/" target="_blank">Transparency</a></li>
+    </ul>
+    <div class="footer-copy">© 2025 Dangerous Speech Project. A fiscally sponsored project of New Venture Fund.</div>
+  </div>
+</footer>
+
+</body>
+</html>
